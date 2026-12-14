@@ -1,10 +1,10 @@
 {
     'name': 'Flous Flow Shop Floor',
-    'version': '19.0.1.0.2',
+    'version': '20.0.0.0.0',
     'category': 'Manufacturing/Manufacturing',
     'summary': 'Dedicated standard-style Shop Floor work order screen.',
     'description': """
-Dedicated Shop Floor entry point for manufacturing work orders.
+Dedicated Shop Floor entry point for Odoo 20 manufacturing work orders.
 
 The module intentionally uses Odoo's native mrp.workorder model, actions,
 timers and work order buttons. Employee productivity and payroll integration
